@@ -1,0 +1,216 @@
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap");
+
+:root {
+  --light: #fff;
+  --dark: #0f0f0f;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Instrument Serif", sans-serif;
+  background-color: var(--light);
+  color: var(--dark);
+}
+
+img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+h1 {
+  font-size: clamp(5rem, 6vw, 7rem);
+  font-weight: 500;
+  line-height: 0.8;
+}
+
+p {
+  font-size: 1.35rem;
+  line-height: 1;
+}
+
+section {
+  position: relative;
+  width: 100%;
+  height: 100svh;
+  overflow: hidden;
+}
+
+.hero {
+  perspective: 1000px;
+  color: var(--light);
+}
+
+.sky-container,
+.hero-copy,
+.window-container,
+.hero-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  will-change: transform;
+}
+
+.sky-container {
+  height: 350svh;
+}
+
+.hero-copy {
+  height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.saas-hero {
+  width: min(40rem, 100%);
+  font-family:
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
+  text-align: center;
+}
+
+.saas-eyebrow {
+  display: inline-block;
+  margin-bottom: 1rem;
+  padding: 0.35rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.95);
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+}
+
+.saas-title {
+  margin-bottom: 1.25rem;
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  font-family: inherit;
+}
+
+.saas-lead {
+  margin: 0 auto 1.75rem;
+  max-width: 34rem;
+  font-size: clamp(1rem, 2vw, 1.125rem);
+  line-height: 1.55;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.82);
+  font-family: inherit;
+}
+
+.saas-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+}
+
+.saas-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem 1.35rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 0.5rem;
+  transition:
+    background 0.15s ease,
+    color 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.saas-btn-primary {
+  color: #0f0f0f;
+  background: #fff;
+  border: 1px solid #fff;
+}
+
+.saas-btn-primary:hover {
+  background: rgba(255, 255, 255, 0.92);
+}
+
+.saas-btn-secondary {
+  color: #fff;
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.saas-btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.saas-footnote {
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.55);
+  font-family: inherit;
+}
+
+.hero-panel {
+  width: 100%;
+  height: 100%;
+  padding: 2rem;
+  display: flex;
+  transform-style: preserve-3d;
+}
+
+.hero-panel .col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.hero-panel .col p {
+  width: 50%;
+}
+
+.hero-panel .col:nth-child(2) {
+  align-items: flex-end;
+  text-align: right;
+}
+
+.window-container {
+  height: 100svh;
+}
+
+.hero-header {
+  height: 100svh;
+  transform-style: preserve-3d;
+}
+
+@media (max-width: 1000px) {
+  h1 {
+    font-size: 3rem;
+  }
+
+  p {
+    font-size: 1.125rem;
+  }
+
+  .saas-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
